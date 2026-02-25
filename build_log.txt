@@ -1,0 +1,59 @@
+﻿Node.js version v23.9.0 detected.
+Odd numbered Node.js versions will not enter LTS status and should not be used for production. For more information, please see https://nodejs.org/en/about/previous-releases/.
+[33mÔØ»[39m Building...
+[32mÔ£ö[39m Building...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m        [2m | [22m [1mRaw size[22m[2m | [22m[1mEstimated transfer size[22m
+[32mmain-TFUSP6FX.js[39m   [2m | [22m[2mmain[22m         [2m | [22m[36m423.02 kB[39m[2m | [22m               [36m89.23 kB[39m
+[32mstyles-VFIPAUIC.css[39m[2m | [22m[2mstyles[22m       [2m | [22m [36m24.03 kB[39m[2m | [22m                [36m2.57 kB[39m
+
+[1m [22m                  [2m | [22m[1mInitial total[22m[2m | [22m[1m447.05 kB[22m[2m | [22m               [1m91.79 kB[22m
+
+Application bundle generation failed. [3.887 seconds] - 2026-02-20T01:12:16.251Z
+
+[1m[33m[33mÔû▓ [43;33m[[43;30mWARNING[43;33m][0m [1mExpected identifier but found whitespace[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    angular:styles/component:css;7dfadbf2186da09c90ce455fee394ebcfbff4f0ed68fde675583d784ad828136;C:/Users/danie/OneDrive/Documentos/Publicidad/herpes-detect-landing/src/app/components/features/features.component.ts:102:22:
+[37m      102 Ôöé       scrollbar-width:[32m[37m thin;
+          ÔòÁ                       [32m^[0m
+
+
+[33mÔû▓ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected ";"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    angular:styles/component:css;7dfadbf2186da09c90ce455fee394ebcfbff4f0ed68fde675583d784ad828136;C:/Users/danie/OneDrive/Documentos/Publicidad/herpes-detect-landing/src/app/components/features/features.component.ts:102:27:
+[37m      102 Ôöé       scrollbar-width: thin[32m;[37m
+          ÔòÁ                            [32m^[0m
+
+
+[33mÔû▓ [43;33m[[43;30mWARNING[43;33m][0m [1mangular:styles/component:css;26a7d35d34abd067019a82adba6ef3378ddef022ce1c26d41ba66916470f5850;C:/Users/danie/OneDrive/Documentos/Publicidad/herpes-detect-landing/src/app/components/hero/hero.component.ts exceeded maximum budget. Budget 4.00 kB was not met by 3.47 kB with a total of 7.47 kB.[0m
+
+
+[33mÔû▓ [43;33m[[43;30mWARNING[43;33m][0m [1mangular:styles/component:css;627bd22a6976a8b647b0c2f4e130160d1d4e7613ddc4810247248700c2e0a61a;C:/Users/danie/OneDrive/Documentos/Publicidad/herpes-detect-landing/src/app/components/comparison/comparison.component.ts exceeded maximum budget. Budget 4.00 kB was not met by 719 bytes with a total of 4.72 kB.[0m
+
+
+[33mÔû▓ [43;33m[[43;30mWARNING[43;33m][0m [1mangular:styles/component:css;7dfadbf2186da09c90ce455fee394ebcfbff4f0ed68fde675583d784ad828136;C:/Users/danie/OneDrive/Documentos/Publicidad/herpes-detect-landing/src/app/components/features/features.component.ts exceeded maximum budget. Budget 4.00 kB was not met by 6.38 kB with a total of 10.38 kB.[0m
+
+
+[33mÔû▓ [43;33m[[43;30mWARNING[43;33m][0m [1mangular:styles/component:css;560ed9914dd9b65f1ce0a892f92abf6c4601cad4fc2e94da8bbf647fdc3e824a;C:/Users/danie/OneDrive/Documentos/Publicidad/herpes-detect-landing/src/app/components/navbar/navbar.component.ts exceeded maximum budget. Budget 4.00 kB was not met by 895 bytes with a total of 4.89 kB.[0m
+
+
+[33mÔû▓ [43;33m[[43;30mWARNING[43;33m][0m [1mangular:styles/component:css;6f4d112569e950e5ac3c919c90735404e19f734ce89aa6f8f81874b61ebdb693;C:/Users/danie/OneDrive/Documentos/Publicidad/herpes-detect-landing/src/app/components/pricing/pricing.component.ts exceeded maximum budget. Budget 4.00 kB was not met by 1.13 kB with a total of 5.13 kB.[0m
+
+
+[33mÔû▓ [43;33m[[43;30mWARNING[43;33m][0m [1mangular:styles/component:css;c040aed23ff45bd4ea78d5bd6065794abba71e8ea12582acfa78723e9c5da18c;C:/Users/danie/OneDrive/Documentos/Publicidad/herpes-detect-landing/src/app/components/how-it-works/how-it-works.component.ts exceeded maximum budget. Budget 4.00 kB was not met by 739 bytes with a total of 4.74 kB.[0m
+
+
+[33mÔû▓ [43;33m[[43;30mWARNING[43;33m][0m [1mangular:styles/component:css;b529e308136e17f06ebe29c5af671724d4c175029aa6b6dd67ff733eb8721795;C:/Users/danie/OneDrive/Documentos/Publicidad/herpes-detect-landing/src/app/components/chat-widget/chat-widget.component.ts exceeded maximum budget. Budget 4.00 kB was not met by 1.55 kB with a total of 5.55 kB.[0m
+
+
+[33mÔû▓ [43;33m[[43;30mWARNING[43;33m][0m [1mangular:styles/component:css;f891788dc1cd6fe3dc3b69445e5fea47f4f9b41fd60a3593acb5aa3381a84c7a;C:/Users/danie/OneDrive/Documentos/Publicidad/herpes-detect-landing/src/app/components/interactive-demo/interactive-demo.component.ts exceeded maximum budget. Budget 4.00 kB was not met by 5.98 kB with a total of 9.98 kB.[0m
+
+
+[33mÔû▓ [43;33m[[43;30mWARNING[43;33m][0m [1mangular:styles/component:css;5b49a4e58f339eceb865c7cbd20522e48be606fc65a1b8f0bc59f33143931c34;C:/Users/danie/OneDrive/Documentos/Publicidad/herpes-detect-landing/src/app/components/endorsements/endorsements.component.ts exceeded maximum budget. Budget 4.00 kB was not met by 921 bytes with a total of 4.92 kB.[0m
+
+[39m[22m
+[1m[31m[31mX [41;31m[[41;97mERROR[41;31m][0m [1mangular:styles/component:css;7dfadbf2186da09c90ce455fee394ebcfbff4f0ed68fde675583d784ad828136;C:/Users/danie/OneDrive/Documentos/Publicidad/herpes-detect-landing/src/app/components/features/features.component.ts exceeded maximum budget. Budget 8.00 kB was not met by 2.38 kB with a total of 10.38 kB.[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m [1mangular:styles/component:css;f891788dc1cd6fe3dc3b69445e5fea47f4f9b41fd60a3593acb5aa3381a84c7a;C:/Users/danie/OneDrive/Documentos/Publicidad/herpes-detect-landing/src/app/components/interactive-demo/interactive-demo.component.ts exceeded maximum budget. Budget 8.00 kB was not met by 1.98 kB with a total of 9.98 kB.[0m
+
+[39m[22m
